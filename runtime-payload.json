@@ -16,16 +16,13 @@
       "https://xcsq.site"
     ]
   },
-  "expires_at": "2027-03-14T12:23:49Z",
-  "issued_at": "2026-12-15T12:23:49Z",
+  "expires_at": "2027-03-15T07:19:46Z",
+  "issued_at": "2026-12-16T07:19:46Z",
   "release_meta": {
     "app_versions": {
       "android": {
-        "minimum": "1.4.23+38",
-        "latest": "1.4.40+57",
-        "update_url": "https://github.com/XCSQME/xcsq-app-config/releases/download/android-1.4.40-57/XCSQ-Android.apk",
-        "sha256": "8adfebf88f48863864d8153520e290f8d378c5fb39870e2a4e1c6cd0895e5fa8",
         "additional_allowed": [
+          "1.4.40+57",
           "1.4.39+56",
           "1.4.38+54",
           "1.4.37+53",
@@ -42,7 +39,11 @@
           "1.4.26+41",
           "1.4.25+40",
           "1.4.24+39"
-        ]
+        ],
+        "latest": "1.4.41+58",
+        "minimum": "1.4.23+38",
+        "sha256": "11e2c0eb2ac3c77fe43179a2133b94df31e91fcae7ce83e03f1ae2989f581a50",
+        "update_url": "https://github.com/XCSQME/xcsq-app-config/releases/download/android-1.4.41-58/XCSQ-Android.apk"
       },
       "ios": {
         "additional_allowed": [
@@ -65,5 +66,5 @@
     }
   },
   "schema": 1,
-  "sequence": 2026112614
+  "sequence": 2026112615
 }
